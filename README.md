@@ -1,5 +1,7 @@
 # Polynomial Calculator
 
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat&logo=openjdk&logoColor=white) ![Swing](https://img.shields.io/badge/Swing-5382A1?style=flat)
+
 A Java Swing desktop calculator that works with whole polynomials instead of single numbers.
 
 ![Polynomial Calculator](screenshots/calculator.png)
